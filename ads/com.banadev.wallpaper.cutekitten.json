@@ -1,11 +1,11 @@
 {
   "package_name": "com.banadev.wallpaper.cutekitten",
   "ads_enabled": false,
-  "updated_at_wib": "2026-11-30 14:08 WIB",
+  "updated_at_wib": "2026-11-30 14:37 WIB",
   "admob": {
-    "app_open_id": "ca-app-pub-3940256099942544/9257395921",
-    "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
-    "native_id": "ca-app-pub-3940256099942544/2247696110",
+    "app_open_id": "ca-app-pub-6658570461438784/8842753057",
+    "interstitial_id": "ca-app-pub-6658570461438784/1751364588",
+    "native_id": "ca-app-pub-6658570461438784/2018510780",
     "banner_id": "",
     "interstitial_interval_seconds": 60
   },
