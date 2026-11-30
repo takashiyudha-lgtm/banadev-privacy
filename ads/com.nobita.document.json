@@ -1,11 +1,11 @@
 {
   "package_name": "com.nobita.document",
   "ads_enabled": false,
-  "updated_at_wib": "2026-11-30 12:12 WIB",
+  "updated_at_wib": "2026-11-30 13:06 WIB",
   "admob": {
-    "app_open_id": "ca-app-pub-3940256099942544/9257395921",
-    "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
-    "native_id": "ca-app-pub-3940256099942544/2247696110",
+    "app_open_id": "ca-app-pub-6658570461438784/7804042127",
+    "interstitial_id": "ca-app-pub-6658570461438784/8222397412",
+    "native_id": "ca-app-pub-6658570461438784/9116676683",
     "banner_id": "",
     "interstitial_interval_seconds": 60
   },
