@@ -5,5 +5,12 @@
       "version_code": 3,
       "locked_at_wib": "2026-11-30 11:11 WIB"
     }
+  },
+  "com.nobita.document": {
+    "build_aab": {
+      "nama_app": "PDF Reader & All Doc Viewer",
+      "version_code": 2,
+      "locked_at_wib": "2026-11-30 12:29 WIB"
+    }
   }
 }
