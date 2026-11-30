@@ -12,5 +12,12 @@
       "version_code": 3,
       "locked_at_wib": "2026-11-30 12:59 WIB"
     }
+  },
+  "com.banadev.wallpaper.cutekitten": {
+    "build_aab": {
+      "nama_app": "Cute Kitten 4K Wallpapers",
+      "version_code": 8,
+      "locked_at_wib": "2026-11-30 14:15 WIB"
+    }
   }
 }
