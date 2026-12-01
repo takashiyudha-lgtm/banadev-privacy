@@ -1,8 +1,8 @@
 {
   "package_name": "com.banadev.nobita.one",
   "app_name": "Ninja Action Ultimate Heroes",
-  "ads_enabled": false,
-  "updated_at_wib": "2026-11-30 21:59 WIB",
+  "ads_enabled": true,
+  "updated_at_wib": "2026-12-01 21:39 WIB",
   "admob": {
     "app_open_id": "ca-app-pub-3940256099942544/9257395921",
     "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
