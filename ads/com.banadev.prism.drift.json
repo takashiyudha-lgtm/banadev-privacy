@@ -1,8 +1,8 @@
 {
   "package_name": "com.banadev.prism.drift",
   "app_name": "Color Bus Jam: Parking Sort",
-  "ads_enabled": false,
-  "updated_at_wib": "2026-12-01 12:43 WIB",
+  "ads_enabled": true,
+  "updated_at_wib": "2026-12-01 13:52 WIB",
   "admob": {
     "app_open_id": "ca-app-pub-6658570461438784/4628074246",
     "interstitial_id": "ca-app-pub-6658570461438784/8046117061",
