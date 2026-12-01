@@ -1,0 +1,20 @@
+{
+  "package_name": "com.banadev.velvet.spark.json",
+  "ads_enabled": false,
+  "updated_at_wib": "2026-12-01 21:57 WIB",
+  "admob": {
+    "app_open_id": "ca-app-pub-3940256099942544/9257395921",
+    "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
+    "native_id": "ca-app-pub-3940256099942544/2247696110",
+    "banner_id": "ca-app-pub-3940256099942544/6300978111",
+    "interstitial_interval_seconds": 60
+  },
+  "house_ad": {
+    "enabled": false,
+    "title": "OBD2 Car Code Guide",
+    "target_package": "com.banadev.tiktok.neoncraft",
+    "play_url": "https://play.google.com/store/apps/details?id=com.banadev.tiktok.neoncraft",
+    "banner_url": ""
+  },
+  "privacy_policy_url": ""
+}
