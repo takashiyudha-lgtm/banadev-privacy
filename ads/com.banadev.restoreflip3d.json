@@ -1,0 +1,30 @@
+{
+  "app_name": "Restore & Flip: Pawn Shop 3D",
+  "package_name": "com.banadev.restoreflip3d",
+  "app_id": "ca-app-pub-6658570461438784~1395168566",
+  "ads_enabled": false,
+  "use_test_ids": false,
+  "ad_units": {
+    "app_open": "ca-app-pub-6658570461438784/8303145667",
+    "interstitial": "ca-app-pub-6658570461438784/5485410633",
+    "rewarded": "ca-app-pub-6658570461438784/4300533500",
+    "native": "ca-app-pub-6658570461438784/3235310955"
+  },
+  "settings": {
+    "interstitial_cooldown_seconds": 45,
+    "interstitial_sell_interval": 2,
+    "native_interval_seconds": 60,
+    "app_open_interval_seconds": 180,
+    "banner_enabled": false
+  },
+  "more_apps_json_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/more_games.json",
+  "privacy_policy_url": "https://takashiyudha-lgtm.github.io/banadev-privacy/",
+  "house_ad": {
+    "enabled": true,
+    "title": "MintScope: Coin Value & ID",
+    "subtitle": "Scan rare coins & check collector value offline!",
+    "image_url": "",
+    "target_url": "https://play.google.com/store/apps/details?id=com.banadev.amber.orbit",
+    "cta_text": "TRY FREE"
+  }
+}
