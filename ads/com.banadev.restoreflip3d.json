@@ -2,8 +2,8 @@
   "app_name": "Restore & Flip: Pawn Shop 3D",
   "package_name": "com.banadev.restoreflip3d",
   "app_id": "ca-app-pub-6658570461438784~1395168566",
-  "ads_enabled": false,
-  "use_test_ids": false,
+  "ads_enabled": true,
+  "use_test_ids": true,
   "ad_units": {
     "app_open": "ca-app-pub-6658570461438784/8303145667",
     "interstitial": "ca-app-pub-6658570461438784/5485410633",
