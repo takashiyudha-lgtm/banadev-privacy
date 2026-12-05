@@ -1,0 +1,11 @@
+{
+  "package_name": "com.banadev.simulasi.cat",
+  "ads_enabled": false,
+  "admob_app_id": "ca-app-pub-3940256099942544~3347511713",
+  "app_open_id": "ca-app-pub-3940256099942544/9257395921",
+  "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
+  "rewarded_id": "ca-app-pub-3940256099942544/5224354917",
+  "interstitial_cooldown_sec": 60,
+  "min_version_code": 1,
+  "cross_promo": []
+}
