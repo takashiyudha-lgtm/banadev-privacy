@@ -1,20 +1,30 @@
 {
+  "app_name": "Cute Kitten 3D: Cat Breeder",
   "package_name": "com.banadev.wallpaper.cutekitten",
-  "ads_enabled": true,
-  "updated_at_wib": "2026-11-30 20:02 WIB",
-  "admob": {
-    "app_open_id": "ca-app-pub-6658570461438784/8842753057",
-    "interstitial_id": "ca-app-pub-6658570461438784/1751364588",
-    "native_id": "ca-app-pub-6658570461438784/2018510780",
-    "banner_id": "",
-    "interstitial_interval_seconds": 60
+  "app_id": "ca-app-pub-6658570461438784~7462409150",
+  "ads_enabled": false,
+  "use_test_ids": false,
+  "ad_units": {
+    "app_open": "ca-app-pub-6658570461438784/8842753057",
+    "interstitial": "ca-app-pub-6658570461438784/1751364588",
+    "rewarded": "ca-app-pub-6658570461438784/5894554886",
+    "native": "ca-app-pub-6658570461438784/2018510780"
   },
+  "settings": {
+    "interstitial_cooldown_seconds": 60,
+    "interstitial_event_interval": 2,
+    "native_interval_seconds": 60,
+    "app_open_interval_seconds": 180,
+    "banner_enabled": false
+  },
+  "more_apps_json_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/crosslink/main/more_games.json",
+  "privacy_policy_url": "https://takashiyudha-lgtm.github.io/banadev-privacy/cute-kitten-4k-wallpapers.html",
   "house_ad": {
-    "enabled": false,
-    "title": "OBD2 Car Code Guide & Fix Hint",
-    "target_package": "com.banadev.tiktok.neoncraft",
-    "play_url": "https://play.google.com/store/apps/details?id=com.banadev.tiktok.neoncraft",
-    "banner_url": ""
-  },
-  "privacy_policy_url": "https://takashiyudha-lgtm.github.io/banadev-privacy/cute-kitten-4k-wallpapers.html"
+    "enabled": true,
+    "title": "Restore & Flip: Pawn Shop 3D",
+    "subtitle": "Clean rusty antiques & win 3D auctions offline!",
+    "image_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/icon_restore_flip.png",
+    "target_url": "https://play.google.com/store/apps/details?id=com.banadev.restoreflip3d",
+    "cta_text": "PLAY FREE"
+  }
 }
