@@ -3,12 +3,12 @@
   "app_name": "Cute Kitten 3D: Cat Breeder",
   "version_min": "2.0.0",
   "ads_enabled": false,
-  "use_test_ads": true,
+  "use_test_ads": false,
   "admob": {
-    "app_id": "ca-app-pub-3940256099942544~3347511713",
-    "app_open_id": "ca-app-pub-3940256099942544/9257395921",
-    "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
-    "rewarded_id": "ca-app-pub-3940256099942544/5224354917"
+    "app_id": "ca-app-pub-6658570461438784~7462409150",
+    "app_open_id": "ca-app-pub-6658570461438784/8842753057",
+    "interstitial_id": "ca-app-pub-6658570461438784/1751364588",
+    "rewarded_id": "ca-app-pub-6658570461438784/5894554886"
   },
   "ad_rules": {
     "interstitial_cooldown_sec": 90,
