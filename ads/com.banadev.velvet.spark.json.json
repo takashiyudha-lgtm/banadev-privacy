@@ -1,6 +1,6 @@
 {
   "package_name": "com.banadev.velvet.spark.json",
-  "ads_enabled": true,
+  "ads_enabled": false,
   "updated_at_wib": "2026-12-08 18:29 WIB",
   "admob": {
     "app_open_id": "ca-app-pub-3940256099942544/9257395921",
