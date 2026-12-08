@@ -1,8 +1,8 @@
 {
   "package_name": "com.banadev.velvet.spark",
   "app_name": "Brain Twist: Tricky Riddles",
-  "ads_enabled": false,
-  "updated_at_wib": "2026-12-06 07:08 WIB",
+  "ads_enabled": true,
+  "updated_at_wib": "2026-12-08 18:27 WIB",
   "admob": {
     "app_open_id": "ca-app-pub-6658570461438784/1205376549",
     "interstitial_id": "ca-app-pub-6658570461438784/9305685855",
