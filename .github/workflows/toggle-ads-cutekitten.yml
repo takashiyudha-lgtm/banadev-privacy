@@ -1,0 +1,115 @@
+name: Remote AdMob Control - Cute Kitten 3D
+
+on:
+  workflow_dispatch:
+    inputs:
+      ads_enabled:
+        description: 'Turn Remote Ads ON (true) or OFF (false - safe for Play review)'
+        required: true
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+      use_test_ads:
+        description: 'Use Google Test Ad IDs (true for testing, false for live revenue)'
+        required: true
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+      interstitial_cooldown_sec:
+        description: 'Interstitial cooldown in seconds (recommended: 90)'
+        required: false
+        default: '90'
+        type: string
+      app_open_id:
+        description: 'Optional: Update AdMob App Open Unit ID (leave blank to keep current)'
+        required: false
+        default: ''
+        type: string
+      interstitial_id:
+        description: 'Optional: Update AdMob Interstitial Unit ID (leave blank to keep current)'
+        required: false
+        default: ''
+        type: string
+      rewarded_id:
+        description: 'Optional: Update AdMob Rewarded Unit ID (leave blank to keep current)'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  update-remote-config:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout banadev-privacy
+        uses: actions/checkout@v4
+
+      - name: Update and Validate Remote AdMob JSON
+        env:
+          INPUT_ADS_ENABLED: ${{ inputs.ads_enabled }}
+          INPUT_USE_TEST_ADS: ${{ inputs.use_test_ads }}
+          INPUT_COOLDOWN: ${{ inputs.interstitial_cooldown_sec }}
+          INPUT_APP_OPEN_ID: ${{ inputs.app_open_id }}
+          INPUT_INTER_ID: ${{ inputs.interstitial_id }}
+          INPUT_REWARD_ID: ${{ inputs.rewarded_id }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, sys
+
+          path = "ads/com.banadev.wallpaper.cutekitten.json"
+          if not os.path.exists(path):
+              print(f"ERROR: {path} not found in banadev-privacy repo!")
+              sys.exit(1)
+
+          with open(path, "r", encoding="utf-8") as f:
+              data = json.load(f)
+
+          unit_re = re.compile(r"^ca-app-pub-\d{16}/\d{10}$")
+
+          data["ads_enabled"] = (os.environ["INPUT_ADS_ENABLED"].lower() == "true")
+          data["use_test_ads"] = (os.environ["INPUT_USE_TEST_ADS"].lower() == "true")
+
+          cooldown_raw = os.environ.get("INPUT_COOLDOWN", "").strip()
+          if cooldown_raw.isdigit() and int(cooldown_raw) >= 60:
+              data.setdefault("ad_rules", {})["interstitial_cooldown_sec"] = int(cooldown_raw)
+
+          for env_key, json_key in [
+              ("INPUT_APP_OPEN_ID", "app_open_id"),
+              ("INPUT_INTER_ID", "interstitial_id"),
+              ("INPUT_REWARD_ID", "rewarded_id"),
+          ]:
+              val = os.environ.get(env_key, "").strip()
+              if val:
+                  if not unit_re.match(val):
+                      print(f"ERROR: Invalid AdMob Unit ID format for {json_key}: {val}")
+                      sys.exit(1)
+                  data.setdefault("admob", {})[json_key] = val
+
+          with open(path, "w", encoding="utf-8") as f:
+              json.dump(data, f, indent=2, ensure_ascii=False)
+              f.write("\n")
+
+          print("Updated successfully:", json.dumps({
+              "ads_enabled": data["ads_enabled"],
+              "use_test_ads": data["use_test_ads"],
+              "cooldown": data["ad_rules"]["interstitial_cooldown_sec"]
+          }))
+          PY
+
+      - name: Commit & Push Updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add ads/com.banadev.wallpaper.cutekitten.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Remote AdMob update cutekitten (ads_enabled=${{ inputs.ads_enabled }})"
+            git push
+          fi
