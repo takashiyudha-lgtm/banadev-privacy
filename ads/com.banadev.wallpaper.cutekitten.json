@@ -2,7 +2,7 @@
   "package_name": "com.banadev.wallpaper.cutekitten",
   "app_name": "Cute Kitten 3D: Cat Breeder",
   "version_min": "2.0.0",
-  "ads_enabled": false,
+  "ads_enabled": true,
   "use_test_ads": true,
   "admob": {
     "app_id": "ca-app-pub-6658570461438784~7462409150",
