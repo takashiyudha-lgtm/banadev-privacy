@@ -51,6 +51,69 @@
       "subtitle": "Offline Car Fault Code Reference",
       "package_id": "com.banadev.tiktok.neoncraft",
       "url": "https://play.google.com/store/apps/details?id=com.banadev.tiktok.neoncraft"
+    },
+    {
+      "package_id": "com.banadev.restoreflip3d",
+      "name": "Restore & Flip: Pawn Shop 3D",
+      "tagline": "Wash, polish rusty antiques & win 3D auctions offline",
+      "icon_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/icon_restore_flip.png",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.restoreflip3d"
+    },
+    {
+      "package_id": "com.banadev.mmachicken.sim",
+      "name": "MMA Chicken: Fight Tycoon",
+      "tagline": "Train & evolve your champion MMA rooster offline",
+      "icon_url": "",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.mmachicken.sim"
+    },
+    {
+      "package_id": "com.banadev.amber.orbit",
+      "name": "MintScope: Coin Value & ID",
+      "tagline": "Scan rare coins & check collector value offline",
+      "icon_url": "",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.amber.orbit"
+    },
+    {
+      "package_id": "com.banadev.wallpaper.forest",
+      "name": "Ultimate Football 2026",
+      "tagline": "Fast offline stadium football action & world cups",
+      "icon_url": "",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.wallpaper.forest"
+    },
+    {
+      "package_id": "com.banadev.nobita.one",
+      "name": "Ninja Action: Ultimate Heroes",
+      "tagline": "Fast-paced offline shinobi arcade combat",
+      "icon_url": "",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.nobita.one"
+    },
+    {
+      "package_id": "com.banadev.brokenscreen",
+      "name": "Block Smash: Neon Puzzle",
+      "tagline": "Addictive 8x8 offline neon block puzzle",
+      "icon_url": "",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.brokenscreen"
+    },
+    {
+      "package_id": "com.banadev.nature.app.wallpaper",
+      "name": "HydroFlow Water Tracker",
+      "tagline": "Daily hydration tracker & smart reminders",
+      "icon_url": "",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.nature.app.wallpaper"
+    },
+    {
+      "package_id": "com.banadev.tiktok.neoncraft",
+      "name": "OBD2 Car Code Guide & Fix Hint",
+      "tagline": "Instant offline car diagnostic fault code lookup",
+      "icon_url": "",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.tiktok.neoncraft"
+    },
+    {
+      "package_id": "com.banadev.studio.docflow",
+      "name": "DocFlow: PDF & Receipt Scanner",
+      "tagline": "Fast mobile document & receipt PDF scanner",
+      "icon_url": "",
+      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.studio.docflow"
     }
   ]
 }
