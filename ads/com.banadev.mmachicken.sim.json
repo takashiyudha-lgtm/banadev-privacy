@@ -4,7 +4,7 @@
   "app_id": "ca-app-pub-6658570461438784~1629046824",
   "ads_enabled": false,
   "use_test_ids": false,
-  "updated_at_wib": "2026-12-10 13:10 WIB",
+  "updated_at_wib": "2026-12-10 16:35 WIB",
   "admob": {
     "app_open_id": "ca-app-pub-6658570461438784/2087698470",
     "interstitial_id": "ca-app-pub-6658570461438784/8002883488",
@@ -31,6 +31,54 @@
     "play_url": "https://play.google.com/store/apps/details?id=com.banadev.wallpaper.cutekitten",
     "banner_url": "",
     "accent_hex": "#FF9800"
+  },
+  "crosslink_apps": [
+    {
+      "title": "Cute Kitten 3D: Cat Breeder",
+      "tagline": "Adopt, pet & breed 70+ 3D cats offline!",
+      "package_id": "com.banadev.wallpaper.cutekitten",
+      "badge": "NEW"
+    },
+    {
+      "title": "Ultimate Football 2026",
+      "tagline": "Offline 3D Football League & World Cup!",
+      "package_id": "com.banadev.wallpaper.forest",
+      "badge": "HOT"
+    },
+    {
+      "title": "Pro Ninja Shadow 2027",
+      "tagline": "Retro 2D Offline Ninja Action Combat",
+      "package_id": "com.banadev.ninjabrawl",
+      "badge": "ACTION"
+    },
+    {
+      "title": "Block Smash Puzzle",
+      "tagline": "Relaxing Offline 8x8 Neon Block Puzzle",
+      "package_id": "com.banadev.brokenscreen",
+      "badge": "PUZZLE"
+    },
+    {
+      "title": "MintScope: Coin Value & ID",
+      "tagline": "Identify Rare Coins & Silver Melt Value",
+      "package_id": "com.banadev.amber.orbit",
+      "badge": "TOP"
+    },
+    {
+      "title": "DocFlow PDF Scanner",
+      "tagline": "Fast Offline Document & Receipt Scanner",
+      "package_id": "com.banadev.studio.docflow",
+      "badge": "TOOL"
+    },
+    {
+      "title": "OBD2 Car Code Guide",
+      "tagline": "Instant Car Engine Diagnostic Code Reader",
+      "package_id": "com.banadev.tiktok.neoncraft",
+      "badge": "AUTO"
+    }
+  ],
+  "links": {
+    "privacy_policy_url": "https://takashiyudha-lgtm.github.io/banadev-privacy/mma-chicken-fight-tycoon.html",
+    "developer_store_url": "https://play.google.com/store/apps/developer?id=Banadev"
   },
   "privacy_policy_url": "https://takashiyudha-lgtm.github.io/banadev-privacy/mma-chicken-fight-tycoon.html"
 }
