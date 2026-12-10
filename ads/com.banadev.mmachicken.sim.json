@@ -1,20 +1,36 @@
 {
   "package_name": "com.banadev.mmachicken.sim",
+  "app_name": "MMA Chicken: Fight Tycoon",
+  "app_id": "ca-app-pub-6658570461438784~1629046824",
   "ads_enabled": false,
-  "updated_at_wib": "2026-11-29 03:37 WIB",
+  "use_test_ids": false,
+  "updated_at_wib": "2026-12-10 13:10 WIB",
   "admob": {
     "app_open_id": "ca-app-pub-6658570461438784/2087698470",
     "interstitial_id": "ca-app-pub-6658570461438784/8002883488",
+    "rewarded_id": "ca-app-pub-6658570461438784/6645569789",
     "native_id": "ca-app-pub-6658570461438784/2988032391",
-    "banner_id": "ca-app-pub-6658570461438784/7349039101",
+    "banner_id": "",
     "interstitial_interval_seconds": 60
   },
-  "house_ad": {
-    "enabled": false,
-    "title": "OBD2 Car Code Guide",
-    "target_package": "com.banadev.tiktok.neoncraft",
-    "play_url": "https://play.google.com/store/apps/details?id=com.banadev.tiktok.neoncraft",
-    "banner_url": ""
+  "rules": {
+    "show_app_open_on_start": true,
+    "show_banner_in_gym": false,
+    "hide_banner_in_fight": true,
+    "interstitial_every_n_fights": 2,
+    "interstitial_cooldown_sec": 60,
+    "max_free_rewarded_refills_per_day": 5
   },
-  "privacy_policy_url": ""
+  "house_ad": {
+    "enabled": true,
+    "title": "Cute Kitten 3D: Cat Breeder",
+    "subtitle": "Adopt & breed 70+ cute 3D cats offline!",
+    "cta_text": "PLAY FREE",
+    "target_package": "com.banadev.wallpaper.cutekitten",
+    "package_id": "com.banadev.wallpaper.cutekitten",
+    "play_url": "https://play.google.com/store/apps/details?id=com.banadev.wallpaper.cutekitten",
+    "banner_url": "",
+    "accent_hex": "#FF9800"
+  },
+  "privacy_policy_url": "https://takashiyudha-lgtm.github.io/banadev-privacy/mma-chicken-fight-tycoon.html"
 }
