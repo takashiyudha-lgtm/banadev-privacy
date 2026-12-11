@@ -2,9 +2,9 @@
   "package_name": "com.banadev.mmachicken.sim",
   "app_name": "MMA Chicken: Fight Tycoon",
   "app_id": "ca-app-pub-6658570461438784~1629046824",
-  "ads_enabled": false,
+  "ads_enabled": true,
   "use_test_ids": false,
-  "updated_at_wib": "2026-12-10 16:35 WIB",
+  "updated_at_wib": "2026-12-11 09:36 WIB",
   "admob": {
     "app_open_id": "ca-app-pub-6658570461438784/2087698470",
     "interstitial_id": "ca-app-pub-6658570461438784/8002883488",
