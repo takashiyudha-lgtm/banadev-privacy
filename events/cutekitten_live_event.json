@@ -9,7 +9,7 @@
     "id": "event_noel_himalayan_2026",
     "name": "Noel Frost-Crown Himalayan",
     "tier": "LimitedEvent",
-    "model_glb_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/events/models/Cat_Noel_Event2026.glb",
+    "model_glb_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/events/Cat_Noel_Event2026.glb",
     "fallback_base_mesh": "BanadevCat_Master_HD",
     "purr_bank_bonus_percent": 30,
     "rare_breed_luck_percent": 10
