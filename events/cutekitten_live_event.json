@@ -1,4 +1,11 @@
 {
+  "enabled": true,
+  "show_popup_on_launch": true,
+  "popup_title": "MERRY CHRISTMAS! 🎄",
+  "popup_subtitle": "7-Day Christmas Miracle Event",
+  "popup_event_info": "Log in 7 days in a row & breed 1 kitten to unlock Limited Noel Frost-Crown Himalayan forever!",
+  "popup_bonus_info": "Holiday Bonus: +30% Purr Bank Coins & +10% Rare Breed Luck (Ends Dec 30, 2026)",
+  "popup_cta_text": "VIEW EVENT & REWARD",
   "event_id": "xmas_noel_2026",
   "event_title": "7-Day Christmas Miracle",
   "event_start_utc": "2026-12-13T00:00:00Z",
