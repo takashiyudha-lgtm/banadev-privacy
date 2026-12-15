@@ -23,8 +23,11 @@
     "enabled": true,
     "title": "MintScope: Coin Value & ID",
     "subtitle": "Scan rare coins & check collector value offline!",
-    "image_url": "",
+    "image_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.amber.orbit.jpg",
     "target_url": "https://play.google.com/store/apps/details?id=com.banadev.amber.orbit",
-    "cta_text": "TRY FREE"
+    "cta_text": "TRY FREE",
+    "target_package": "com.banadev.amber.orbit",
+    "play_url": "https://play.google.com/store/apps/details?id=com.banadev.amber.orbit",
+    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.amber.orbit.jpg"
   }
 }

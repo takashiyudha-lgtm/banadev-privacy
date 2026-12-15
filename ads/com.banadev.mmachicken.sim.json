@@ -24,12 +24,12 @@
   "house_ad": {
     "enabled": true,
     "title": "Cute Kitten 3D: Cat Breeder",
-    "subtitle": "Adopt & breed 70+ cute 3D cats offline!",
+    "subtitle": "Adopt, groom & breed adorable 3D kittens offline!",
     "cta_text": "PLAY FREE",
     "target_package": "com.banadev.wallpaper.cutekitten",
     "package_id": "com.banadev.wallpaper.cutekitten",
     "play_url": "https://play.google.com/store/apps/details?id=com.banadev.wallpaper.cutekitten",
-    "banner_url": "",
+    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.wallpaper.cutekitten.jpg",
     "accent_hex": "#FF9800"
   },
   "crosslink_apps": [

@@ -118,10 +118,10 @@
   ],
   "house_ad": {
     "enabled": false,
-    "title": "OBD2 Car Code Guide",
-    "target_package": "com.banadev.tiktok.neoncraft",
-    "play_url": "https://play.google.com/store/apps/details?id=com.banadev.tiktok.neoncraft",
-    "banner_url": ""
+    "title": "Restore & Flip: Pawn Shop 3D",
+    "target_package": "com.banadev.restoreflip3d",
+    "play_url": "https://play.google.com/store/apps/details?id=com.banadev.restoreflip3d",
+    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.restoreflip3d.jpg"
   },
   "updated_at_wib": "2026-12-15 14:08 WIB"
 }

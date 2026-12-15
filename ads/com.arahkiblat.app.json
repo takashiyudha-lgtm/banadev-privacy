@@ -12,10 +12,10 @@
   },
   "house_ad": {
     "enabled": false,
-    "title": "OBD2 Car Code Guide & Fix Hint",
-    "target_package": "com.banadev.tiktok.neoncraft",
-    "play_url": "https://play.google.com/store/apps/details?id=com.banadev.tiktok.neoncraft",
-    "banner_url": ""
+    "title": "HydroFlow Water Tracker",
+    "target_package": "com.banadev.nature.app.wallpaper",
+    "play_url": "https://play.google.com/store/apps/details?id=com.banadev.nature.app.wallpaper",
+    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.nature.app.wallpaper.jpg"
   },
   "privacy_policy_url": "https://takashiyudha-lgtm.github.io/banadev-privacy/"
 }

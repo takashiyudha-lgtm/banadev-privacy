@@ -11,10 +11,10 @@
   },
   "house_ad": {
     "enabled": true,
-    "title": "OBD2 Car Code Guide",
-    "target_package": "com.banadev.tiktok.neoncraft",
-    "play_url": "https://play.google.com/store/apps/details?id=com.banadev.tiktok.neoncraft",
-    "banner_url": ""
+    "title": "PDF Reader & All Doc Viewer",
+    "target_package": "com.nobita.document",
+    "play_url": "https://play.google.com/store/apps/details?id=com.nobita.document",
+    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.nobita.document.jpg"
   },
   "privacy_policy_url": ""
 }
