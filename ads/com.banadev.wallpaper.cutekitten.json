@@ -2,7 +2,7 @@
   "package_name": "com.banadev.wallpaper.cutekitten",
   "app_name": "Cute Kitten 3D: Cat Breeder",
   "version_min": "2.0.0",
-  "ads_enabled": false,
+  "ads_enabled": true,
   "use_test_ads": false,
   "admob": {
     "app_id": "ca-app-pub-6658570461438784~7462409150",
@@ -115,5 +115,13 @@
       "icon_url": "",
       "store_url": "https://play.google.com/store/apps/details?id=com.banadev.studio.docflow"
     }
-  ]
+  ],
+  "house_ad": {
+    "enabled": false,
+    "title": "OBD2 Car Code Guide",
+    "target_package": "com.banadev.tiktok.neoncraft",
+    "play_url": "https://play.google.com/store/apps/details?id=com.banadev.tiktok.neoncraft",
+    "banner_url": ""
+  },
+  "updated_at_wib": "2026-12-15 14:08 WIB"
 }
