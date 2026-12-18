@@ -4,6 +4,11 @@
   "version_min": "2.0.0",
   "ads_enabled": true,
   "use_test_ads": false,
+  "banner_enabled": false,
+  "show_banner": false,
+  "rewarded_enabled": true,
+  "app_open_enabled": true,
+  "interstitial_cooldown": 75,
   "admob": {
     "app_id": "ca-app-pub-6658570461438784~7462409150",
     "app_open_id": "ca-app-pub-6658570461438784/8842753057",
@@ -11,8 +16,10 @@
     "rewarded_id": "ca-app-pub-6658570461438784/5894554886"
   },
   "ad_rules": {
-    "interstitial_cooldown_sec": 90,
-    "first_session_grace_sec": 90,
+    "interstitial_cooldown_sec": 75,
+    "first_session_grace_sec": 75,
+    "app_open_interval_seconds": 180,
+    "app_open_after_internal_ad_sec": 30,
     "preload_max_per_format": 1,
     "daily_growth_boost_cap": 5
   },
@@ -123,5 +130,5 @@
     "play_url": "https://play.google.com/store/apps/details?id=com.banadev.restoreflip3d",
     "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.restoreflip3d.jpg"
   },
-  "updated_at_wib": "2026-12-15 14:08 WIB"
+  "updated_at_wib": "2026-12-18 12:10 WIB"
 }
