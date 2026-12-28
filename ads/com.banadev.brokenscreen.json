@@ -2,9 +2,11 @@
   "package_name": "com.banadev.brokenscreen",
   "app_name": "Block Smash: Neon Puzzle",
   "ads_enabled": true,
-  "updated_at_wib": "2026-12-28 17:38 WIB",
+  "is_open_app_enabled": false,
+  "updated_at_wib": "2026-12-28 23:08 WIB",
   "admob": {
-    "app_open_id": "ca-app-pub-3940256099942544/9257395921",
+    "_backup_app_open_id": "ca-app-pub-3940256099942544/9257395921",
+    "app_open_id": "",
     "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
     "native_id": "ca-app-pub-3940256099942544/2247696110",
     "banner_id": "",

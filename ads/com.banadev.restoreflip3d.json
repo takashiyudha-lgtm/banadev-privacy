@@ -7,7 +7,7 @@
   "is_open_app_enabled": false,
   "ad_units": {
     "_backup_app_open_id": "ca-app-pub-6658570461438784/8303145667",
-    "app_open": "",
+    "app_open": "ca-app-pub-0000000000000000/0000000000",
     "interstitial": "ca-app-pub-6658570461438784/5485410633",
     "rewarded": "ca-app-pub-6658570461438784/4300533500",
     "native": "ca-app-pub-6658570461438784/3235310955"
@@ -16,7 +16,7 @@
     "interstitial_cooldown_seconds": 420,
     "interstitial_sell_interval": 2,
     "native_interval_seconds": 60,
-    "app_open_interval_seconds": 180,
+    "app_open_interval_seconds": 8640000,
     "banner_enabled": false
   },
   "more_apps_json_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/more_games.json",
