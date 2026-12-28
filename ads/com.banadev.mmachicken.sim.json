@@ -4,21 +4,21 @@
   "app_id": "ca-app-pub-6658570461438784~1629046824",
   "ads_enabled": true,
   "use_test_ids": false,
-  "updated_at_wib": "2026-12-11 09:36 WIB",
+  "updated_at_wib": "2026-12-28 17:38 WIB",
   "admob": {
     "app_open_id": "ca-app-pub-6658570461438784/2087698470",
     "interstitial_id": "ca-app-pub-6658570461438784/8002883488",
     "rewarded_id": "ca-app-pub-6658570461438784/6645569789",
     "native_id": "ca-app-pub-6658570461438784/2988032391",
     "banner_id": "",
-    "interstitial_interval_seconds": 60
+    "interstitial_interval_seconds": 420
   },
   "rules": {
-    "show_app_open_on_start": true,
+    "show_app_open_on_start": false,
     "show_banner_in_gym": false,
     "hide_banner_in_fight": true,
     "interstitial_every_n_fights": 2,
-    "interstitial_cooldown_sec": 60,
+    "interstitial_cooldown_sec": 420,
     "max_free_rewarded_refills_per_day": 5
   },
   "house_ad": {

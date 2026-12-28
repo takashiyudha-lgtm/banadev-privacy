@@ -4,14 +4,16 @@
   "app_id": "ca-app-pub-6658570461438784~1395168566",
   "ads_enabled": true,
   "use_test_ids": false,
+  "is_open_app_enabled": false,
   "ad_units": {
-    "app_open": "ca-app-pub-6658570461438784/8303145667",
+    "_backup_app_open_id": "ca-app-pub-6658570461438784/8303145667",
+    "app_open": "",
     "interstitial": "ca-app-pub-6658570461438784/5485410633",
     "rewarded": "ca-app-pub-6658570461438784/4300533500",
     "native": "ca-app-pub-6658570461438784/3235310955"
   },
   "settings": {
-    "interstitial_cooldown_seconds": 45,
+    "interstitial_cooldown_seconds": 420,
     "interstitial_sell_interval": 2,
     "native_interval_seconds": 60,
     "app_open_interval_seconds": 180,
