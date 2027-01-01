@@ -2,13 +2,15 @@
   "package_name": "com.banadev.wallpaper.forest",
   "app_name": "Ultimate Football 2026",
   "ads_enabled": true,
-  "updated_at_wib": "2027-01-01 12:38 WIB",
+  "is_open_app_enabled": false,
+  "updated_at_wib": "2027-01-01 12:55 WIB",
   "admob": {
-    "app_open_id": "ca-app-pub-6658570461438784/3865884850",
+    "_backup_app_open_id": "ca-app-pub-6658570461438784/3865884850",
+    "app_open_id": "",
     "interstitial_id": "ca-app-pub-6658570461438784/7322089142",
     "native_id": "ca-app-pub-6658570461438784/6766695575",
     "banner_id": "",
-    "interstitial_interval_seconds": 90
+    "interstitial_interval_seconds": 420
   },
   "house_ad": {
     "enabled": true,
