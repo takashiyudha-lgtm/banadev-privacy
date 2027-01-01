@@ -95,40 +95,21 @@
       "store_url": "https://play.google.com/store/apps/details?id=com.banadev.nobita.one"
     },
     {
-      "package_id": "com.banadev.brokenscreen",
-      "name": "Block Smash: Neon Puzzle",
-      "tagline": "Addictive 8x8 offline neon block puzzle",
-      "icon_url": "",
-      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.brokenscreen"
-    },
-    {
       "package_id": "com.banadev.nature.app.wallpaper",
       "name": "HydroFlow Water Tracker",
       "tagline": "Daily hydration tracker & smart reminders",
       "icon_url": "",
       "store_url": "https://play.google.com/store/apps/details?id=com.banadev.nature.app.wallpaper"
-    },
-    {
-      "package_id": "com.banadev.tiktok.neoncraft",
-      "name": "OBD2 Car Code Guide & Fix Hint",
-      "tagline": "Instant offline car diagnostic fault code lookup",
-      "icon_url": "",
-      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.tiktok.neoncraft"
-    },
-    {
-      "package_id": "com.banadev.studio.docflow",
-      "name": "DocFlow: PDF & Receipt Scanner",
-      "tagline": "Fast mobile document & receipt PDF scanner",
-      "icon_url": "",
-      "store_url": "https://play.google.com/store/apps/details?id=com.banadev.studio.docflow"
     }
   ],
   "house_ad": {
-    "enabled": false,
-    "title": "Restore & Flip: Pawn Shop 3D",
-    "target_package": "com.banadev.restoreflip3d",
-    "play_url": "https://play.google.com/store/apps/details?id=com.banadev.restoreflip3d",
-    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.restoreflip3d.jpg"
+    "enabled": true,
+    "title": "Robot Vacuum Home Setup Hint",
+    "subtitle": "Smart robot vacuum mapping, zones & troubleshooting tips!",
+    "cta_text": "OPEN GUIDE",
+    "target_package": "com.banadev.wallpaper.underwater",
+    "play_url": "https://play.google.com/store/apps/details?id=com.banadev.wallpaper.underwater",
+    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.wallpaper.underwater.jpg"
   },
-  "updated_at_wib": "2026-12-28 17:38 WIB"
+  "updated_at_wib": "2027-01-01 16:55 WIB"
 }

@@ -4,7 +4,7 @@
   "app_id": "ca-app-pub-6658570461438784~1629046824",
   "ads_enabled": true,
   "use_test_ids": false,
-  "updated_at_wib": "2026-12-28 17:38 WIB",
+  "updated_at_wib": "2027-01-01 16:55 WIB",
   "admob": {
     "app_open_id": "ca-app-pub-6658570461438784/2087698470",
     "interstitial_id": "ca-app-pub-6658570461438784/8002883488",
@@ -34,46 +34,70 @@
   },
   "crosslink_apps": [
     {
-      "title": "Cute Kitten 3D: Cat Breeder",
-      "tagline": "Adopt, pet & breed 70+ 3D cats offline!",
-      "package_id": "com.banadev.wallpaper.cutekitten",
-      "badge": "NEW"
-    },
-    {
-      "title": "Ultimate Football 2026",
-      "tagline": "Offline 3D Football League & World Cup!",
-      "package_id": "com.banadev.wallpaper.forest",
+      "title": "Robot Vacuum Home Setup Hint",
+      "tagline": "Smart robot vacuum mapping, zones & troubleshooting tips!",
+      "package_id": "com.banadev.wallpaper.underwater",
       "badge": "HOT"
     },
     {
-      "title": "Pro Ninja Shadow 2027",
-      "tagline": "Retro 2D Offline Ninja Action Combat",
-      "package_id": "com.banadev.ninjabrawl",
-      "badge": "ACTION"
-    },
-    {
-      "title": "Block Smash Puzzle",
-      "tagline": "Relaxing Offline 8x8 Neon Block Puzzle",
-      "package_id": "com.banadev.brokenscreen",
-      "badge": "PUZZLE"
-    },
-    {
       "title": "MintScope: Coin Value & ID",
-      "tagline": "Identify Rare Coins & Silver Melt Value",
+      "tagline": "Scan rare coins & check collector value offline!",
       "package_id": "com.banadev.amber.orbit",
       "badge": "TOP"
     },
     {
-      "title": "DocFlow PDF Scanner",
-      "tagline": "Fast Offline Document & Receipt Scanner",
+      "title": "OBD2 Car Code Guide & Fix Hint",
+      "tagline": "Offline check engine DTC lookup & repair cost guide!",
+      "package_id": "com.banadev.tiktok.neoncraft",
+      "badge": "AUTO"
+    },
+    {
+      "title": "Block Smash: Neon Puzzle",
+      "tagline": "Relaxing offline neon block puzzle & combo clears!",
+      "package_id": "com.banadev.brokenscreen",
+      "badge": "PUZZLE"
+    },
+    {
+      "title": "Restore & Flip: Pawn Shop 3D",
+      "tagline": "Wash, polish rusty antiques & win 3D auctions offline!",
+      "package_id": "com.banadev.restoreflip3d",
+      "badge": "3D SIM"
+    },
+    {
+      "title": "Cute Kitten 3D: Cat Breeder",
+      "tagline": "Adopt, dress up & breed 70+ cute 3D cats offline!",
+      "package_id": "com.banadev.wallpaper.cutekitten",
+      "badge": "CUTE"
+    },
+    {
+      "title": "Color Cargo Jam: Truck Sort",
+      "tagline": "100 offline color pickup truck sorting puzzles!",
+      "package_id": "com.banadev.prism.drift",
+      "badge": "PUZZLE"
+    },
+    {
+      "title": "Brain Twist: Tricky Riddles",
+      "tagline": "100 funny offline brain teaser riddles & IQ meter!",
+      "package_id": "com.banadev.velvet.spark",
+      "badge": "BRAIN"
+    },
+    {
+      "title": "DocFlow: PDF & Receipt Scanner",
+      "tagline": "Clean mobile PDF document & receipt scanner offline!",
       "package_id": "com.banadev.studio.docflow",
       "badge": "TOOL"
     },
     {
-      "title": "OBD2 Car Code Guide",
-      "tagline": "Instant Car Engine Diagnostic Code Reader",
-      "package_id": "com.banadev.tiktok.neoncraft",
-      "badge": "AUTO"
+      "title": "Obsidian 4K AMOLED Wallpapers",
+      "tagline": "Sleek dark 4K AMOLED & 3D parallax wallpapers offline!",
+      "package_id": "com.banadev.nobione",
+      "badge": "4K"
+    },
+    {
+      "title": "Ultimate Football 2026",
+      "tagline": "Fast offline stadium football league & knockout cups!",
+      "package_id": "com.banadev.wallpaper.forest",
+      "badge": "SPORTS"
     }
   ],
   "links": {

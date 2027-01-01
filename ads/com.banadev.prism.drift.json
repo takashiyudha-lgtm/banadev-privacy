@@ -3,7 +3,7 @@
   "app_name": "Color Bus Jam: Parking Sort",
   "ads_enabled": true,
   "is_open_app_enabled": false,
-  "updated_at_wib": "2026-12-28 17:38 WIB",
+  "updated_at_wib": "2027-01-01 16:55 WIB",
   "admob": {
     "_backup_app_open_id": "ca-app-pub-6658570461438784/4628074246",
     "app_open_id": "",
@@ -14,11 +14,11 @@
     "interstitial_interval_seconds": 420
   },
   "house_ad": {
-    "enabled": false,
-    "title": "Brain Twist: Tricky Riddles",
-    "target_package": "com.banadev.velvet.spark",
-    "play_url": "https://play.google.com/store/apps/details?id=com.banadev.velvet.spark",
-    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.velvet.spark.jpg"
+    "enabled": true,
+    "title": "Block Smash: Neon Puzzle",
+    "target_package": "com.banadev.brokenscreen",
+    "play_url": "https://play.google.com/store/apps/details?id=com.banadev.brokenscreen",
+    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.brokenscreen.jpg"
   },
   "privacy_policy_url": "https://takashiyudha-lgtm.github.io/banadev-privacy/color-bus-jam-parking-sort.html"
 }
