@@ -1,20 +1,20 @@
 {
   "package_name": "com.banadev.studio.docflow",
   "ads_enabled": true,
-  "updated_at_wib": "2026-12-02 15:45 WIB",
+  "updated_at_wib": "2027-01-01 18:30 WIB",
   "admob": {
     "app_open_id": "ca-app-pub-3940256099942544/9257395921",
     "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
     "native_id": "ca-app-pub-3940256099942544/2247696110",
     "banner_id": "ca-app-pub-3940256099942544/6300978111",
-    "interstitial_interval_seconds": 60
+    "interstitial_interval_seconds": 120
   },
   "house_ad": {
     "enabled": true,
-    "title": "PDF Reader & All Doc Viewer",
-    "target_package": "com.nobita.document",
-    "play_url": "https://play.google.com/store/apps/details?id=com.nobita.document",
-    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.nobita.document.jpg"
+    "title": "Robot Vacuum Home Setup Hint",
+    "target_package": "com.banadev.wallpaper.underwater",
+    "play_url": "https://play.google.com/store/apps/details?id=com.banadev.wallpaper.underwater",
+    "banner_url": "https://raw.githubusercontent.com/takashiyudha-lgtm/banadev-privacy/main/assets/house_ad/com.banadev.wallpaper.underwater.jpg"
   },
   "privacy_policy_url": ""
 }
