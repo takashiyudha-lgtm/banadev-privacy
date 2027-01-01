@@ -1,16 +1,16 @@
 {
   "package_name": "com.banadev.nobita.one",
   "app_name": "Ninja Action Ultimate Heroes",
-  "ads_enabled": false,
-  "cooldown_seconds": 420,
+  "ads_enabled": true,
+  "cooldown_seconds": 90,
   "interval_click": 2,
-  "updated_at_wib": "2026-12-28 17:38 WIB",
+  "updated_at_wib": "2027-01-01 12:38 WIB",
   "admob": {
     "app_open_id": "ca-app-pub-6658570461438784/8203170406",
     "interstitial_id": "ca-app-pub-6658570461438784/4263925394",
     "native_id": "ca-app-pub-3940256099942544/2247696110",
     "banner_id": "",
-    "interstitial_interval_seconds": 420
+    "interstitial_interval_seconds": 90
   },
   "house_ad": {
     "enabled": true,
